@@ -6,7 +6,7 @@
 <title>Unlimited Upside Holdings</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Alfa+Slab+One&family=Big+Shoulders+Display:wght@600;800;900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,600&family=Bungee&family=Chakra+Petch:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&family=DM+Serif+Display:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=Jost:wght@300;400;500&family=Nunito:wght@400;600;800&family=Press+Start+2P&family=Sora:wght@300;400;600;700&family=Syne:wght@500;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Alfa+Slab+One&family=Big+Shoulders+Display:wght@600;800;900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,600&family=Bungee&family=Chakra+Petch:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&family=DM+Serif+Display:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=Jost:wght@300;400;500&family=Nunito:wght@400;600;800&family=Outfit:wght@300;400;600;800&family=Press+Start+2P&family=Sora:wght@300;400;600;700&family=Syne:wght@500;800&display=swap" rel="stylesheet">
 <style>
 /* Layout idea: one persistent black menu bar; each company is a full-bleed view with its own single-theme world. */
 :root{
@@ -426,6 +426,36 @@ section{padding:72px 0}
 #v-forty-under-40 .grid div b{display:block;font-family:"Bodoni Moda",serif;font-size:22px;color:var(--red);font-weight:600}
 #v-forty-under-40 .grid div:first-child{background:var(--red)}
 #v-forty-under-40 .grid div:first-child b{color:#fff}
+
+/* ---------- EYEBALL IT ---------- */
+#v-eyeball-it{background:#fff;color:#10214a;--bl:#2f6bff;--hi:#ffe66b;font-family:"Outfit","Helvetica Neue",Arial,sans-serif}
+#v-eyeball-it .hero{padding:64px 0;background:#eef3ff}
+#v-eyeball-it .lg{font-weight:800;font-size:24px;letter-spacing:-.02em}
+#v-eyeball-it .lg i{font-style:normal;filter:blur(1.4px)}
+#v-eyeball-it h1{font-weight:800;font-size:clamp(42px,6.6vw,88px);letter-spacing:-.04em;line-height:.98;margin:22px 0 18px}
+#v-eyeball-it h1 span{background:var(--hi);padding:0 .12em}
+#v-eyeball-it h1 em{font-style:normal;filter:blur(3px)}
+#v-eyeball-it .lede{font-size:20px;font-weight:300;max-width:48ch}
+#v-eyeball-it .btn{background:var(--bl);color:#fff;border-radius:99px;font-weight:600;padding:15px 26px}
+#v-eyeball-it .chart{background:#fff;border:3px solid #10214a;border-radius:10px;max-width:360px;margin:0 auto;padding:26px 20px;text-align:center;font-weight:800;line-height:1.15;box-shadow:10px 10px 0 var(--bl)}
+#v-eyeball-it .chart div{letter-spacing:.32em;margin-right:-.32em}
+#v-eyeball-it h2{font-weight:800;font-size:clamp(30px,4.2vw,50px);letter-spacing:-.035em;line-height:1.02;margin-bottom:26px}
+#v-eyeball-it .st b{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--bl);color:#fff;font-weight:800}
+#v-eyeball-it .st h3{font-size:23px;font-weight:600;margin:12px 0 6px}
+#v-eyeball-it .st p,#v-eyeball-it .pl p{font-weight:300;font-size:16.5px}
+#v-eyeball-it .blue{background:#10214a;color:#fff}
+#v-eyeball-it .rx{background:#fff;color:#10214a;border-radius:16px;padding:26px;font-variant-numeric:tabular-nums}
+#v-eyeball-it .rx small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#5a6a94}
+#v-eyeball-it .rx table{width:100%;border-collapse:collapse;margin:10px 0 14px}
+#v-eyeball-it .rx td{padding:10px 0;border-bottom:1px solid #dfe6f7;font-size:17px}
+#v-eyeball-it .rx td:last-child{text-align:right;font-weight:800;font-size:22px}
+#v-eyeball-it .rx button{width:100%;padding:15px;border:0;border-radius:99px;background:var(--bl);color:#fff;font-weight:600;font-size:17px}
+#v-eyeball-it .rx p{font-size:14.5px;color:#5a6a94;margin-top:12px;min-height:42px}
+#v-eyeball-it .pl{border:2px solid #10214a;border-radius:16px;padding:24px}
+#v-eyeball-it .pl.hot{background:var(--hi)}
+#v-eyeball-it .pl h3{font-size:24px;font-weight:800;display:flex;justify-content:space-between;gap:10px}
+#v-eyeball-it .big b{display:block;font-weight:800;font-size:58px;letter-spacing:-.04em;line-height:1}
+#v-eyeball-it q{display:block;font-weight:600;font-size:clamp(24px,3.2vw,36px);letter-spacing:-.02em;line-height:1.15;max-width:24ch;quotes:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -442,6 +472,7 @@ section{padding:72px 0}
     <a href="#milkr">Milkr</a>
     <a href="#bajangzanite">Bajangzanite</a>
     <a href="#bizscore">BizScore</a>
+    <a href="#eyeball-it">Eyeball It</a>
     <a href="#melons">Melons</a>
     <a href="#trees">Retarded Trees</a>
     <a href="#forty-under-40">40 Under 40</a>
@@ -453,10 +484,10 @@ section{padding:72px 0}
   <div class="wrap">
     <div class="hero">
       <div class="eyebrow">Unlimited Upside Holdings &middot; Annual Report</div>
-      <h1>Nine companies.<br><em>Zero</em> bad ideas.</h1>
+      <h1>Ten companies.<br><em>Zero</em> bad ideas.</h1>
       <p class="lede">A privately held family of category-defining businesses, each conceived by founders with total conviction and no adult supervision. We invest only in businesses with $52 million or more in potential annual revenue. This is everything we've built so far.</p>
       <div class="facts">
-        <div><b class="num">9</b><span>Portfolio companies</span></div>
+        <div><b class="num">10</b><span>Portfolio companies</span></div>
         <div><b class="num">$0</b><span>Revenue to date</span></div>
         <div><b class="num">100%</b><span>Founder conviction</span></div>
         <div><b class="num">&infin;</b><span>Total addressable market</span></div>
@@ -471,6 +502,7 @@ section{padding:72px 0}
         <li><a href="#milkr"><span class="tk">MILK</span><span class="nm">Milkr</span><span class="ds">On-demand milking. Request a Milker and they arrive at your door with a table. Doubles as donor collection.</span><span class="st">Gig economy</span><span>&rarr;</span></a></li>
         <li><a href="#bajangzanite"><span class="tk">BJNG</span><span class="nm">Bajangzanite</span><span class="ds">Twin-dome bentonite containment for nuclear power and protection.</span><span class="st">Energy &amp; defense</span><span>&rarr;</span></a></li>
         <li><a href="#bizscore"><span class="tk">BIZS</span><span class="nm">BizScore</span><span class="ds">A marketplace for buying and selling businesses, where every listing carries one score.</span><span class="st">Fintech</span><span>&rarr;</span></a></li>
+        <li><a href="#eyeball-it"><span class="tk">EYE</span><span class="nm">Eyeball It</span><span class="ds">Contact lens prescriptions by video call, or by guess. Lenses arrive by mail either way.</span><span class="st">Telehealth</span><span>&rarr;</span></a></li>
         <li><a href="#melons"><span class="tk">MLON</span><span class="nm">Melons</span><span class="ds">A softer place to fall apart. Premium comfort, questionable composure.</span><span class="st">Comfort hospitality</span><span>&rarr;</span></a></li>
         <li><a href="#trees"><span class="tk">RTRD</span><span class="nm">Retarded Trees</span><span class="ds">Synthetic trees charged with flame retardant that put out wildfires before they spread.</span><span class="st">Forestry</span><span>&rarr;</span></a></li>
       </ul>
@@ -1012,15 +1044,81 @@ section{padding:72px 0}
       <li><b class="num">2023</b><div><h3>Time's Man of the Year, 2023</h3><p>Honored one year after his prediction came true, once everyone had finished admitting he was right.</p></div></li>
       <li><b>First</b><div><h3>Invented dipping pizza in ranch</h3><p>The original dip. Founder of Moore Ranch, the company built to protect that legacy.</p></div></li>
       <li><b>Prize</b><div><h3>Winner of the Jobell Peace Prize</h3><p>Awarded for the invention of the bluge.</p></div></li>
-      <li><b>Chair</b><div><h3>Chairman of the Board, Unlimited Upside Holdings</h3><p>Oversees nine portfolio companies with a combined revenue of $0 and a combined potential that cannot be measured.</p></div></li>
+      <li><b>Chair</b><div><h3>Chairman of the Board, Unlimited Upside Holdings</h3><p>Oversees ten portfolio companies with a combined revenue of $0 and a combined potential that cannot be measured.</p></div></li>
     </ul>
   </div></section>
   <div class="wrap"><p class="fine">Unlimited Upside Quarterly is published by Unlimited Upside Holdings, whose chairman is Jimmy Moore. The editors see no conflict.</p></div>
 </main>
 
+<!-- ================= EYEBALL IT ================= -->
+<main id="v-eyeball-it" class="view">
+  <div class="hero"><div class="wrap g2">
+    <div>
+      <div class="lg">Eyeball <i>It</i></div>
+      <h1>Contacts without the <span>eye doctor.</span> Or the <em>accuracy.</em></h1>
+      <p class="lede">Skip the waiting room, the puff of air, and "which is better, one or two." Jump on a four-minute video call, or let us pick a prescription for you and see how it goes. Lenses in your mailbox by Friday.</p>
+      <a class="btn" href="#eyeball-plans">Get lenses</a>
+    </div>
+    <div class="chart" role="img" aria-label="Eye chart whose lines read: Eyeball it, close enough">
+      <div style="font-size:110px">E</div>
+      <div style="font-size:72px">Y E</div>
+      <div style="font-size:50px">B A L</div>
+      <div style="font-size:36px;filter:blur(.5px)">L I T</div>
+      <div style="font-size:25px;filter:blur(1.3px)">C L O S E</div>
+      <div style="font-size:18px;filter:blur(2.4px)">E N O U G H</div>
+    </div>
+  </div></div>
+  <section><div class="wrap">
+    <h2>How it works</h2>
+    <div class="g3 st">
+      <div><b>1</b><h3>Hop on a call</h3><p>A person in a white coat appears on video. They are not in a medical building. Do not ask about the background.</p></div>
+      <div><b>2</b><h3>Take the exam</h3><p>They hold up fingers. You say a number. If your Wi-Fi freezes, we go with whatever you said last.</p></div>
+      <div><b>3</b><h3>Check the mail</h3><p>Lenses arrive in 3 to 5 days. Put them in. If the world looks correct, congratulations. If not, see our swap program.</p></div>
+    </div>
+  </div></section>
+  <section class="blue"><div class="wrap g2">
+    <div>
+      <h2>Or skip the call and roll the dice.</h2>
+      <p style="font-weight:300;font-size:18px;max-width:46ch;color:#c9d4f5">Our most popular option. No exam, no call, no questions. We assign you a prescription at random and ship it. One in six customers gets it right on the first try, which is better than you'd think.</p>
+    </div>
+    <div class="rx">
+      <small>Your prescription</small>
+      <table>
+        <tr><td>Right eye</td><td id="eb-od">&minus;2.75</td></tr>
+        <tr><td>Left eye</td><td id="eb-os">+1.50</td></tr>
+        <tr><td>Astigmatism</td><td id="eb-as">Probably</td></tr>
+      </table>
+      <button type="button" id="eb-go">Guess again</button>
+      <p id="eb-note" aria-live="polite">Prescribed with moderate confidence and no information.</p>
+    </div>
+  </div></section>
+  <section id="eyeball-plans"><div class="wrap">
+    <h2>Pick your level of certainty</h2>
+    <div class="g3">
+      <div class="pl"><h3>The Call <span class="num">$39</span></h3><p>A four-minute video exam with a real person. Includes one follow-up text that says "how's that?"</p></div>
+      <div class="pl hot"><h3>The Guess <span class="num">$9</span></h3><p>A random prescription, shipped today. See how it goes. Most people adjust within a week or stop driving.</p></div>
+      <div class="pl"><h3>The Monthly Guess <span class="num">$19/mo</span></h3><p>A new random prescription every month until one works. Cancel the moment you can read this.</p></div>
+    </div>
+  </div></section>
+  <section style="background:#eef3ff"><div class="wrap g2">
+    <div class="g3 big" style="grid-template-columns:1fr 1fr">
+      <div><b class="num">4 min</b>Average exam, including small talk</div>
+      <div><b class="num">1 in 6</b>Guesses correct on the first try</div>
+      <div><b class="num">100%</b>Of customers can see something</div>
+      <div><b class="num">0</b>Eye doctors involved</div>
+    </div>
+    <div><h2>The swap program</h2><p style="font-weight:300;font-size:18px;max-width:44ch">Wrong prescription? Somebody out there got yours. Post your lenses on our swap board and trade with another customer until everyone can see. It's a community.</p></div>
+  </div></section>
+  <section><div class="wrap g2">
+    <q>"I can see my house from here. I don't know whose house it is, but I can see it."</q>
+    <div><p style="font-weight:600">Doug, 51</p><p style="font-weight:300;color:#5a6a94">Monthly Guess subscriber, month seven.</p></div>
+  </div></section>
+  <div class="wrap"><p class="fine">Eyeball It is not an optometrist, an ophthalmologist, or a real company. Do not operate vehicles, forklifts, or grills until you are sure about the lenses. Glasses coming soon, same method.</p></div>
+</main>
+
 <script>
 (function(){
-  var views=['home','trees','bajangzanite','urinal-games','bizscore','melons','ice-cream','moore-ranch','milkr','useless-merch','forty-under-40'];
+  var views=['home','trees','bajangzanite','urinal-games','bizscore','melons','eyeball-it','ice-cream','moore-ranch','milkr','useless-merch','forty-under-40'];
   function show(){
     var h=(location.hash||'').slice(1), v=views.indexOf(h)>=0?h:null, anchor=null;
     if(!v&&h){anchor=document.getElementById(h);var p=anchor&&anchor.closest('.view');v=p?p.id.slice(2):'home';}
@@ -1054,6 +1152,16 @@ section{padding:72px 0}
   }
   bq.forEach(function(c){c.addEventListener('change',bz);});bz();
 
+
+
+  // eyeball it
+  var ebn=['Prescribed with moderate confidence and no information.','This one feels right. We have no basis for that.','Bold. Try it for a week and report back.','Statistically, somebody has this prescription.','Our system suggests squinting as a backup.','If the left one is blurry, swap them. That fixes it about half the time.'],ebi=0;
+  function ebr(){var v=(Math.round((Math.random()*12-8)*4)/4);return (v>0?'+':v<0?'\u2212':'')+Math.abs(v).toFixed(2);}
+  document.getElementById('eb-go').addEventListener('click',function(){
+    document.getElementById('eb-od').textContent=ebr();document.getElementById('eb-os').textContent=ebr();
+    document.getElementById('eb-as').textContent=['Probably','Sure','Who can say','Only on weekends','Yes, a lot'][Math.floor(Math.random()*5)];
+    document.getElementById('eb-note').textContent=ebn[++ebi%ebn.length];
+  });
 
   // useless merch
   var uf=document.getElementById('um-form'),ui=document.getElementById('um-idea'),ug=document.getElementById('um-ghost'),uo=document.getElementById('um-out');
